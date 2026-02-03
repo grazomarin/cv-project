@@ -75,7 +75,7 @@
 	},
 	"devDependencies": {
 		"cz-conventional-changelog": "^3.3.0",
-		"eslint": "^8.32.0",
+		"eslint": "^9.26.0",
 		"gh-pages": "^4.0.0",
 		"prettier": "^2.8.3",
 		"uniqid": "^5.4.0"
